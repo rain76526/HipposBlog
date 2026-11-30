@@ -1,7 +1,21 @@
 ---
 layout: page
-title: About
+title: 關於 About
 permalink: /about
 ---
 
-Millennial is a minimalist Jekyll theme. The purpose of this theme is to provide a simple, clean, content-focused publishing platform for your publication site or blog. You can find everything you need to get started under documentation. For more information on how to install and use this theme, check out [the documentation]({{ site.github.url }}{% post_url 2016-10-10-getting-started %}).
+嗨，我是**大麥河馬**。
+
+平常寫程式、喜歡旅行，這裡是我記錄生活的地方。
+
+旅行讓我充電，程式讓我思考，這個 blog 是兩者之間的喘息空間。
+
+---
+
+**旅遊足跡**：北海道 · 湯布院 · 九州 · 沖繩 · 名古屋（即將）
+
+**目前在研究**：Python 自動化、YouTube 影片生產流程
+
+---
+
+有什麼想聊的，歡迎來信：[rain76526@gmail.com](mailto:rain76526@gmail.com)
