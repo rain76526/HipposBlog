@@ -11,7 +11,7 @@
               <a href="{{ site.github.url }}{{ mypost.url }}">
                 <div class="related-thumbnail">
                   {% if mypost.image %}
-                    <img src="{{ site.url }}{{ site.baseurl }}/assets/img/{{ mypost.image }}">
+                    <img src="{% if mypost.image contains 'http' %}{{ mypost.image }}{% else %}{{ site.url }}{{ site.baseurl }}/assets/img/{{ mypost.image }}{% endif %}">
                   {% endif %}
                 </div>
                 <div class="related-title">
