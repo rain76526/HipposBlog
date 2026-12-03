@@ -24,9 +24,6 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_9896.jpg
 🏨 **松尾2飯店｜住評**
 
 
-https://res.cloudinary.com/cpielda6/image/upload/v1796102777/IMG_9906.jpg
-
-
 飯店位置好到不能更好，在國際通後方的街道內，隔壁就有一間餐廳，出門正對面是碩大的停車場。
 這是一棟公寓式的飯店，輸入密碼進入後就會看到兩台Ipad 放置於門口與電梯口之間的走廊中心，這兩台Ipad 也就是用來作為 Check In 和 Check Out的。
 
