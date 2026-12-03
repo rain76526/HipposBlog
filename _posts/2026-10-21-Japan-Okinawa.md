@@ -33,18 +33,20 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_9896.jpg
 這裡的空間也不大，在裡面也沒有空調，雖然來到的時間已經是秋季，但還是熱得要死，這點真的建議改善一下。
 
 我們入住了401號房，走的是實用路線，房間裡面備有電磁爐、熱水器、冰箱和簡單的餐具。
-![房間的一腳是小而巧的餐廚角落](https://res.cloudinary.com/cpielda6/image/upload/v1796102776/IMG_9905.jpg)
-
+![房間的一角是小而巧的餐廚](https://res.cloudinary.com/cpielda6/image/upload/v1796102776/IMG_9905.jpg)
+↑ 小而巧的餐廚角落
 
 也因為有帶小朋友，所以我們將床給合併起來，床瞬間變大很多，行李展開的空間也多了一點。
 自從有了小朋友以後，挑選房間都會盡量找可以併床的，除了睡眠空間大一點，也能多擠出一點行李空間，畢竟大多數日本飯店的房間尺寸都不算太大。
 
-![房間照，是兩張大床](https://res.cloudinary.com/cpielda6/image/upload/v1796102775/IMG_9903.jpg)
+![房間照，是兩張雙人床](https://res.cloudinary.com/cpielda6/image/upload/v1796102775/IMG_9903.jpg)
+↑ 房間照，是兩張雙人床
 
 日本標準的更衣間 乾溼分離廁所和浴室，一應具全。
 ![更衣間，洗臉台與洗衣機](https://res.cloudinary.com/cpielda6/image/upload/v1796102778/IMG_9907.jpg)
+↑ 更衣間，洗臉台與洗衣機
 ![乾溼分離的廁所](https://res.cloudinary.com/cpielda6/image/upload/v1796102777/IMG_9906.jpg)
-
+↑ 乾溼分離的廁所
 
 因為到了回到飯店已經是八點快九點了，深知日本餐廳都很早結束營業的我們，就趕緊出門吃飯，用餐結束回到飯店已經快要十點了。然後就發生了這次沖繩之旅最大最大的問題——**浴室沒有熱水！！**
 
@@ -52,7 +54,8 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_9896.jpg
 
 事後查了一下，猜測可能是因為很久沒人住這個房間，服務人員把瓦斯關掉了，導致熱水器無法點火，所以熱水器才會顯示 11 點火失敗。
 
-![顯示11錯誤代碼得](https://res.cloudinary.com/cpielda6/image/upload/v1796102780/IMG_9927.jpg)
+![顯示11錯誤代碼的熱水器面板](https://res.cloudinary.com/cpielda6/image/upload/v1796102780/IMG_9927.jpg)
+↑  顯示11錯誤代碼的熱水器面板
 
 更麻煩的是，這次旅程後半段回到那霸，訂的還是同一間飯店。所以我退房之後就一直透過 Agoda 向飯店反應熱水問題。對方服務人員起初堅持飯店是有熱水的，不太相信我們的說法。後來我說明我們沒有要求退款或追責，只是希望下次 Check in 的時候不要再有同樣的狀況發生，他們才說會注意、確保熱水正常。
 
@@ -77,10 +80,15 @@ https://res.cloudinary.com/cpielda6/image/upload/v1796102782/IMG_9910.jpg
 菜單走的是沖繩家常路線，海葡萄、苦瓜炒豆腐這些都有，各種泡盛調酒選擇也不少，我們點了蝦醬義大利麵，沖繩的傳統甜點莎翁、一些烤串和烤魚，份量實在，價格算親民。
 
 ![烤串](https://res.cloudinary.com/cpielda6/image/upload/v1796102780/IMG_9918.jpg)
+↑ 烤串
 ![煎餃](https://res.cloudinary.com/cpielda6/image/upload/v1796102780/IMG_9914.jpg)
+↑ 煎餃
 ![烤魚](https://res.cloudinary.com/cpielda6/image/upload/v1796102779/IMG_9916.jpg)
+↑ 烤魚
 ![沖繩甜點莎翁，配料分別是紫薯,黃豆,抹茶](https://res.cloudinary.com/cpielda6/image/upload/v1796102777/IMG_9912.jpg)
-![燉煮豬肉豆腐](https://res.cloudinary.com/cpielda6/image/upload/v1796102777/IMG_9915.jpg))
+↑ 沖繩甜點莎翁，配料分別是紫薯,黃豆,抹茶
+![燉煮豬肉豆腐](https://res.cloudinary.com/cpielda6/image/upload/v1796102777/IMG_9915.jpg)
+↑ 燉煮豬肉豆腐
 
 第一天晚上就這樣在居酒屋的喧囂裡吃吃喝喝裡結束了，如果不算我們洗了冷水澡的事件，還算是開了個不錯的頭！
 
