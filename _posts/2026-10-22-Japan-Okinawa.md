@@ -17,7 +17,7 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_0856.jpg
 
 一行人到了取車處，發現車子是一台不到半年的新車，車款是 Toyota Roomy——一台五人座的滑門旅行車，外型相當可愛，是台灣很少見、但在日本相當常見的長方形車款。我們運氣很好，這台新車是剛入庫的成員，總里程才五千多公里，老闆說因為我們訂車時間很早，所以優先幫我們安排了這台。這一刻，昨天的種種不順突然像是整趟旅程先苦後甘的伏筆——看來，要順起來了！
 
-[正面照]((https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0857.jpg)
+[正面照](https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0857.jpg)
 ↑ 正面照 
 
 [行李箱大小](https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0856.jpg)
