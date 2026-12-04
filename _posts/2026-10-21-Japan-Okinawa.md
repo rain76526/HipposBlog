@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 沖繩八天七夜｜Day1, 睽違兩年再次來到沖繩，卻是第一次在日本體會颱風的旅行
+title: 2026.10 沖繩八天七夜｜Day1, 睽違兩年再次來到沖繩，卻是第一次在日本體會颱風的旅行
 author: 大麥河馬
 categories: travel
 tags: [日本,沖繩,旅遊,海灘]
