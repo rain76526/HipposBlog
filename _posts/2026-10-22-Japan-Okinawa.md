@@ -25,7 +25,7 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_0856.jpg
 
 🍜 **IIAS 豐崎百貨美食街｜暫避風雨**
 
-[IIAS的風獅爺]([https://res.cloudinary.com/cpielda6/image/upload/e_pixelate_region:40,x_1850,y_2100,w_500,h_900/v1796265048/IMG_9942.jpg](https://res.cloudinary.com/cpielda6/image/upload/e_pixelate_region:40,x_1850,y_2100,w_500,h_900/v1796265048/IMG_9942.jpg))
+[IIAS的風獅爺](https://res.cloudinary.com/cpielda6/image/upload/e_pixelate_region:40,x_1850,y_2100,w_500,h_900/v1796265048/IMG_9942.jpg)
 ↑ IIAS的風獅爺
 
 
