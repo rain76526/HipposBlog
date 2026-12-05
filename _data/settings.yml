@@ -2,7 +2,7 @@ disqus:
   comments: false
   disqus_shortname: ''
 
-google-ID: ''
+goatcounter: 'hippo'
 
 menu:
 - {name: '旅遊 Travel', url: 'travel'}
