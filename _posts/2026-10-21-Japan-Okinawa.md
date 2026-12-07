@@ -74,7 +74,7 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_9896.jpg
 🍺 **万次郎｜餐廳環境**
 
 推開門整個就是昭和居酒屋的感覺，木質裝潢、吊著的燈籠，背景音樂放著道地日文歌，主打的是沖繩料理配琉球 Highball。
-https://res.cloudinary.com/cpielda6/image/upload/v1796102782/IMG_9910.jpg
+![](https://res.cloudinary.com/cpielda6/image/upload/v1796102782/IMG_9910.jpg)
 氣氛很輕鬆，不會那種高級到讓人不自在的感覺，身邊圍繞著的都是日本人，在旁邊桌的應該是從外地來沖繩玩的年輕日本帥哥，看到我們在自拍，很熱情的幫我們拍了照片，可惜語言不通，不然還真想認識這些熱情的朋友。
 
 菜單走的是沖繩家常路線，海葡萄、苦瓜炒豆腐這些都有，各種泡盛調酒選擇也不少，我們點了蝦醬義大利麵，沖繩的傳統甜點莎翁、一些烤串和烤魚，份量實在，價格算親民。

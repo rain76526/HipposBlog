@@ -17,10 +17,10 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_0856.jpg
 
 一行人到了取車處，發現車子是一台不到半年的新車，車款是 Toyota Roomy——一台五人座的滑門旅行車，外型相當可愛，是台灣很少見、但在日本相當常見的長方形車款。我們運氣很好，這台新車是剛入庫的成員，總里程才五千多公里，老闆說因為我們訂車時間很早，所以優先幫我們安排了這台。這一刻，昨天的種種不順突然像是整趟旅程先苦後甘的伏筆——看來，要順起來了！
 
-[正面照](https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0857.jpg)
+![正面照](https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0857.jpg)
 ↑ 正面照 
 
-[行李箱大小](https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0856.jpg)
+![行李箱大小](https://res.cloudinary.com/cpielda6/image/upload/v1796267542/IMG_0856.jpg)
 ↑ 行李箱大小
 這輛車真的很不錯——後座在載運行李時可以往前推送，讓出收納空間，行李放進飯店後座椅再往後推送延伸座位空間，座位空間立刻變大，對帶著孩子出遊的家庭來說空間十分充足。後座是自動滑門，小朋友愛到不行，這八天七夜，他每次上下車都要自己開關門，完全不用催、不用趕！真的太棒了。
 
@@ -28,7 +28,7 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_0856.jpg
 
 🍜 **IIAS 豐崎百貨美食街｜暫避風雨**
 
-[IIAS的風獅爺](https://res.cloudinary.com/cpielda6/image/upload/e_pixelate_region:40,x_1850,y_2100,w_500,h_900/v1796265048/IMG_9942.jpg)
+![IIAS的風獅爺](https://res.cloudinary.com/cpielda6/image/upload/e_pixelate_region:40,x_1850,y_2100,w_500,h_900/v1796265048/IMG_9942.jpg)
 ↑ IIAS的風獅爺
 
 
@@ -36,7 +36,7 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_0856.jpg
 
 這裡各類熟食、定食、烏龍麵、拉麵都有，乾淨整潔，選擇相當豐富。我們挑了 [鳥玉](https://share.google/spEnQUk7Sn4ekgTg4) 和 [TacoRice Cafe Kijimuna](https://share.google/kGBS95G4UyRILalB4)，用餐區旁邊還有個小型遊樂場可以讓孩子玩耍。颱風天能躲在室內吃熱呼呼的東西，還能讓小朋友放電，這真的是很棒的地方。看來今天是個不錯的開始。
 
-[好吃的鳥玉和 Taco Rice Cafe Kijimuna](https://res.cloudinary.com/cpielda6/image/upload/v1796102782/IMG_9944.jpg)
+![好吃的鳥玉和 Taco Rice Cafe Kijimuna](https://res.cloudinary.com/cpielda6/image/upload/v1796102782/IMG_9944.jpg)
 
 離開 IIAS 後，接上了往北的高速公路。日本的高速公路是收費制，分為 ETC 入口和一般收費入口。沖繩只有一條高速公路縱貫南北，所以我們這次沒有另外租用 ETC，直接走一般付費通道——入口處取得起點的【通行券】，下交流道時將通行券交給收費員工並繳費即可。
 
@@ -76,46 +76,46 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_0856.jpg
 入住手續事前已在網路上完成，在入住當天會收到信件告知密碼。管理棟位於二號館旁邊，如果沒有特殊需求，住在其他館的房客基本上不用特別跑一趟，所有手續都能透過手機完成。小朋友的遊樂設施就在二號館門口（管理棟旁邊），有木製溜滑梯、攀岩牆、小籃框，甚至還有小沙池——帶孩子的家長絕對會愛上這裡。工作人員相當親切，說明清楚，有任何需求都可以到管理棟詢問。
 這裡的房子是獨棟式的二層樓房子，有獨立的停車空間和小庭院，庭院當中甚至還有小桌子，如果有需要可以提前跟管理棟預約要BBQ，他們會準備好食材和烤肉爐給房客，甚至還可以焚火喔，我們這次就有訂焚火組合唷! 
 
-[可以容納大約兩台車的停車處](https://res.cloudinary.com/cpielda6/image/upload/v1796357218/IMG_0860.jpg)
+![可以容納大約兩台車的停車處](https://res.cloudinary.com/cpielda6/image/upload/v1796357218/IMG_0860.jpg)
 ↑ 可以容納大約兩台車的停車處
 
-[小小庭院和戶外桌](https://res.cloudinary.com/cpielda6/image/upload/v1796357218/IMG_0861.jpg)
+![小小庭院和戶外桌](https://res.cloudinary.com/cpielda6/image/upload/v1796357218/IMG_0861.jpg)
 ↑ 小小庭院和戶外桌
 
-[還附有戶外小桌子可以在外面烤肉用餐](https://res.cloudinary.com/cpielda6/image/upload/v1796265040/IMG_9950.jpg)
+![還附有戶外小桌子可以在外面烤肉用餐](https://res.cloudinary.com/cpielda6/image/upload/v1796265040/IMG_9950.jpg)
 ↑ 還附有戶外小桌子可以在外面烤肉用餐
 
 一進門是整潔的客廳，沙發旁邊設有一個小小的良心販賣區，販售煙火、泡泡水等用品，自助投幣即可，不需要特別跑到管理棟。旁邊還有一本簽名簿，可以留下你的旅遊回憶。電視下方也備有桌遊和手作美勞材料，讓小朋友可以打發時間，同樣採自助付費的方式。
 
-[剛進門就有整潔的客廳迎接我們](https://res.cloudinary.com/cpielda6/image/upload/v1796265044/IMG_9948.jpg)  
+![剛進門就有整潔的客廳迎接我們](https://res.cloudinary.com/cpielda6/image/upload/v1796265044/IMG_9948.jpg)  
 ↑ 剛進門就有整潔的客廳迎接我們
 
-[旁邊獨立的廁所](https://res.cloudinary.com/cpielda6/image/upload/v1796265045/IMG_9959.jpg)  
+![旁邊獨立的廁所](https://res.cloudinary.com/cpielda6/image/upload/v1796265045/IMG_9959.jpg)  
 ↑ 浴室旁邊獨立的廁所
 
-[小小的用品販賣區](https://res.cloudinary.com/cpielda6/image/upload/v1796265048/IMG_9958.jpg)  
+![小小的用品販賣區](https://res.cloudinary.com/cpielda6/image/upload/v1796265048/IMG_9958.jpg)  
 ↑ 小小的用品販賣區
 
-[梳洗與更衣間](https://res.cloudinary.com/cpielda6/image/upload/v1796265046/IMG_9960.jpg)  
+![梳洗與更衣間](https://res.cloudinary.com/cpielda6/image/upload/v1796265046/IMG_9960.jpg)  
 ↑ 梳洗與更衣間，旁邊就是浴室，還附洗衣機；進入浴室的門楣上還備有可自行取用的沐浴備品唷！
 
-[浴室小巧周全](https://res.cloudinary.com/cpielda6/image/upload/v1796356162/IMG_9961.jpg)  
+![浴室小巧周全](https://res.cloudinary.com/cpielda6/image/upload/v1796356162/IMG_9961.jpg)  
 ↑ 小巧且周全的浴室
 
 整棟小屋是獨立的兩層樓，一樓是客廳、廚房和衛浴等公共區域，二樓則是休息專區。
 
-[通往二樓的樓梯](https://res.cloudinary.com/cpielda6/image/upload/v1796265034/IMG_9949.jpg)  
+![通往二樓的樓梯](https://res.cloudinary.com/cpielda6/image/upload/v1796265034/IMG_9949.jpg)  
 ↑ 通往二樓的樓梯
 
-[兩間睡房與走廊](https://res.cloudinary.com/cpielda6/image/upload/v1796265038/IMG_9956.jpg)  
+![兩間睡房與走廊](https://res.cloudinary.com/cpielda6/image/upload/v1796265038/IMG_9956.jpg)  
 ↑ 樓上是簡單的兩間睡房
 
 二樓有兩個房間：一間是和式房，鋪榻榻米，可睡兩到三人，如需加床可事先在網站上登記；另一間是西式房，兩張床合併成大床，非常適合親子同睡。兩間房間都可以容納兩大兩小，彈性十足。
 
-[和式睡房](https://res.cloudinary.com/cpielda6/image/upload/v1796356162/IMG_9954.jpg)  
+![和式睡房](https://res.cloudinary.com/cpielda6/image/upload/v1796356162/IMG_9954.jpg)  
 ↑ 和式房
 
-[西式房](https://res.cloudinary.com/cpielda6/image/upload/v1796265036/IMG_9955.jpg)  
+![西式房](https://res.cloudinary.com/cpielda6/image/upload/v1796265036/IMG_9955.jpg)  
 ↑ 西式房
 
 整頓完畢後，就用採購回來的食材煮了簡單的晚餐，泡個熱水澡休息。颱風繼續在外面嚎，我們就在裡面吃飽睡暖。
