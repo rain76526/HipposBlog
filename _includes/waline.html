@@ -1,0 +1,16 @@
+<section class="waline-comments">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@3/dist/waline.css" />
+  <div id="waline"></div>
+  <script type="module">
+    import { init } from 'https://cdn.jsdelivr.net/npm/@waline/client@3/dist/waline.js';
+    init({
+      el: '#waline',
+      serverURL: '{{ site.data.settings.waline.server_url }}',
+      path: '{{ page.url }}',
+      lang: 'zh-TW',
+      dark: 'auto',
+      pageview: false,
+      comment: false
+    });
+  </script>
+</section>

@@ -4,6 +4,9 @@ disqus:
 
 goatcounter: 'hippo'
 
+waline:
+  server_url: 'https://hippo-comments.vercel.app'
+
 menu:
 - {name: '旅遊 Travel', url: 'travel'}
 - {name: '程式 Code',   url: 'code'}
