@@ -1,10 +1,10 @@
 ---
 layout: post
-title: 2026.10 沖繩八天七夜｜Day1, 睽違兩年再次來到沖繩，卻是第一次在日本體會颱風的旅行
+title: 2026.10 沖繩八天七夜｜Day3, 走! 我們出發去中部!!  ((我還沒寫完))
 author: 大麥河馬
 categories: travel
 tags: [日本,沖繩,旅遊,海灘]
-image: https://res.cloudinary.com/cpielda6/image/upload/v1796102773/IMG_9896.jpg
+image: https://res.cloudinary.com/cpielda6/image/upload/v1796692549/IMG_0088.jpg
 ---
 ## 第三天｜大風依舊，但還是出門了
   
