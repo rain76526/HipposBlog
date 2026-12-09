@@ -7,6 +7,11 @@ goatcounter: 'hippo'
 waline:
   server_url: 'https://hippo-comments.vercel.app'
 
+# 背景音樂：填 YouTube 播放清單 ID（list= 後面那串）或單支影片 ID，留空則不顯示
+music:
+  playlist: ''
+  video: ''
+
 menu:
 - {name: '旅遊 Travel', url: 'travel'}
 - {name: '程式 Code',   url: 'code'}
