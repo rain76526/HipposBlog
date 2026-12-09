@@ -23,7 +23,7 @@ permalink: /about
 
 **本職**：  MES C# 全端工程師
 
-**常用/擅長開發工具**： Visual studio , VS Code , SSMS , Claude Code , Claude Cowork ,Github Copilot
+**常用/擅長開發工具**： Visual studio 、VS Code 、 SSMS 、 Claude Code 、 Claude Cowork 、Github Copilot
 
 **興趣發展**：  [YTLofi 頻道經營](https://www.youtube.com/@HippoMellowHour)
 
