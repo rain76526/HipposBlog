@@ -1,0 +1,55 @@
+{%- comment -%}
+  Rewrite Cloudinary delivery URLs so images are served auto-format, auto-quality and size-limited.
+
+  Usage: include this file with two parameters, text (a URL or a whole HTML fragment such as the
+  page content) and w (max width in px). Every
+  ".../image/upload/..." URL found in it is rewritten.
+
+  The optimisation is inserted as its OWN transformation component (separated by "/") directly
+  before the version segment ("v1234567890"), i.e. AFTER any transformation the author already wrote:
+    .../upload/v123/a.jpg                        -> .../upload/f_auto,q_auto,c_limit,w_1200/v123/a.jpg
+    .../upload/e_pixelate_region:40,x_1,y_2,w_3,h_4/v123/a.jpg
+                                                 -> .../upload/e_pixelate_region:40,x_1,y_2,w_3,h_4/f_auto,q_auto,c_limit,w_1200/v123/a.jpg
+  so effects such as the mosaic are applied on the original image first, then the result is downsized.
+
+  Left untouched: non-Cloudinary URLs, URLs that already contain f_auto (idempotent),
+  URLs without a version segment.
+{%- endcomment -%}
+{%- assign cl_opt = 'f_auto,q_auto,c_limit,w_' | append: include.w -%}
+{%- assign cl_marker = '/image/upload/' -%}
+{%- assign cl_chunks = include.text | split: cl_marker -%}
+{%- assign cl_out = '' -%}
+{%- assign cl_prev = '' -%}
+{%- for chunk in cl_chunks -%}
+  {%- if forloop.first -%}
+    {%- assign cl_out = chunk -%}
+  {%- else -%}
+    {%- assign cl_len = cl_prev | size -%}
+    {%- if cl_len > 60 -%}
+      {%- assign cl_start = cl_len | minus: 60 -%}
+      {%- assign cl_tail = cl_prev | slice: cl_start, 60 -%}
+    {%- else -%}
+      {%- assign cl_tail = cl_prev -%}
+    {%- endif -%}
+    {%- assign cl_hit = false -%}
+    {%- assign cl_pre = '' -%}
+    {%- if cl_tail contains 'res.cloudinary.com/' -%}
+      {%- assign cl_segs = chunk | split: '/' -%}
+      {%- for s in cl_segs -%}
+        {%- if s contains '"' or s contains "'" or s contains '<' or s contains '>' or s contains ' ' or s contains 'f_auto' -%}{%- break -%}{%- endif -%}
+        {%- assign cl_c = s | slice: 0 -%}
+        {%- assign cl_n = s | remove_first: 'v' | plus: 0 -%}
+        {%- if cl_c == 'v' and cl_n > 0 -%}{%- assign cl_hit = true -%}{%- break -%}{%- endif -%}
+        {%- assign cl_pre = cl_pre | append: s | append: '/' -%}
+      {%- endfor -%}
+    {%- endif -%}
+    {%- if cl_hit -%}
+      {%- assign cl_rest = chunk | remove_first: cl_pre -%}
+      {%- assign cl_out = cl_out | append: cl_marker | append: cl_pre | append: cl_opt | append: '/' | append: cl_rest -%}
+    {%- else -%}
+      {%- assign cl_out = cl_out | append: cl_marker | append: chunk -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign cl_prev = chunk -%}
+{%- endfor -%}
+{{- cl_out -}}

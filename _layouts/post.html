@@ -11,17 +11,12 @@ layout: default
   {% endif %}
   {% if page.image %}
     <div class="featured-image">
-      <img src="{% if page.image contains 'http' %}{{ page.image }}{% else %}{{ site.github.url }}/assets/img/{{ page.image }}{% endif %}">
+      <img src="{% if page.image contains 'http' %}{% include cloudinary.html text=page.image w=1200 %}{% else %}{{ site.github.url }}/assets/img/{{ page.image }}{% endif %}">
     </div>
   {% endif %}
   <article>
-    {%- comment -%}
-      Serve Cloudinary images resized (1200px wide) and auto-compressed/auto-format.
-      Only matches "/image/upload/v<version>" (no transformation yet), so URLs that already
-      carry transformations (e.g. e_pixelate_region, f_auto) and non-Cloudinary images are untouched,
-      and re-applying is a no-op. Originals stay on Cloudinary; post files are not modified.
-    {%- endcomment -%}
-    {{ content | replace: '/image/upload/v', '/image/upload/f_auto,q_auto,w_1200/v' }}
+    {%- comment -%} Cloudinary images: auto format/quality, max 1200px wide (see _includes/cloudinary.html) {%- endcomment -%}
+    {% include cloudinary.html text=content w=1200 %}
   </article>
   {% if site.hide_post_share != true %}
     {% include post-share.html %}
