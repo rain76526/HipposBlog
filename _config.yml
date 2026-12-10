@@ -9,3 +9,13 @@ plugins:     [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 title:       "Hippo's Journal"
 description: "旅行 × 程式 × 生活記事"
 author:      "大麥河馬"
+
+# Dev-only files (not published): writing guide, check script, assistant notes
+exclude:
+  - docs
+  - scripts
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
