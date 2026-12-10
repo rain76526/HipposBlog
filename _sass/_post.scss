@@ -3,6 +3,11 @@
   display: block;
   margin: 10px auto 10px;
 }
+/* Images inside the post body never exceed their column (mobile overflow fix) */
+.post-content article img {
+  max-width: 100%;
+  height: auto;
+}
 .post-date {
   display: block;
   margin-bottom: 1rem;
