@@ -4,8 +4,11 @@
   <p style="text-align:right;font-size:12px;opacity:.6"><a href="https://db-ip.com" target="_blank" rel="noopener">IP Geolocation by DB-IP</a></p>
   <script type="module">
     import { init } from 'https://cdn.jsdelivr.net/npm/@waline/client@3/dist/waline.js';
-    init({
-      el: '#waline',
+    // Keep the instance on window so pjax.js can destroy it before swapping pages.
+    // Skip if the user already navigated away while this module was loading.
+    const walineEl = document.querySelector('#waline');
+    if (walineEl && walineEl.isConnected) window.__waline = init({
+      el: walineEl,
       serverURL: '{{ site.data.settings.waline.server_url }}',
       path: '{{ page.url }}',
       lang: 'zh-TW',
