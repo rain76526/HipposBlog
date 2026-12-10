@@ -1,3 +1,10 @@
+---
+layout: post
+title: 2026.10 沖繩八天七夜｜Day4 (草稿)
+author: 大麥河馬
+categories: travel
+published: false
+---
 **第4天｜離開名護，釣魚王國和入住美國村北谷**
 
 今天早上將房間整理了一下，就準備離開北谷囉，來到附近的[Potama 沖繩飯糰](https://share.google/Sq30ZXz8hnhau0EBD)
