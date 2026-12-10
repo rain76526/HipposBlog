@@ -15,7 +15,13 @@ layout: default
     </div>
   {% endif %}
   <article>
-    {{ content }}
+    {%- comment -%}
+      Serve Cloudinary images resized (1200px wide) and auto-compressed/auto-format.
+      Only matches "/image/upload/v<version>" (no transformation yet), so URLs that already
+      carry transformations (e.g. e_pixelate_region, f_auto) and non-Cloudinary images are untouched,
+      and re-applying is a no-op. Originals stay on Cloudinary; post files are not modified.
+    {%- endcomment -%}
+    {{ content | replace: '/image/upload/v', '/image/upload/f_auto,q_auto,w_1200/v' }}
   </article>
   {% if site.hide_post_share != true %}
     {% include post-share.html %}
