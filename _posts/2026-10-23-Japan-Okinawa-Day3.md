@@ -1,9 +1,8 @@
 ---
 layout: post
-title: 2026.10 沖繩八天七夜｜Day3, 走! 我們出發去中部!!  ((我還沒寫完))
+title: 2026.10 沖繩八天七夜｜Day3, 走! 我們出發去中部!!
 author: 大麥河馬
 categories: travel
-published: false
 tags: [日本,沖繩,旅遊,海灘]
 image: https://res.cloudinary.com/cpielda6/image/upload/v1796692549/IMG_0088.jpg
 ---
