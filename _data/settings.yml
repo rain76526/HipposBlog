@@ -9,7 +9,7 @@ waline:
 
 # 背景音樂：填 YouTube 播放清單 ID（list= 後面那串）或單支影片 ID，留空則不顯示
 music:
-  playlist: ''
+  playlist: 'PLcyWADWUmTZs'
   video: 'X8ANDV-FFW8'
 
 menu:

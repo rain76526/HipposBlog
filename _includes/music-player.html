@@ -1,92 +1,171 @@
 {% assign m = site.data.settings.music %}
 {% if m.playlist or m.video %}
 <style>
-  #bgm-btn{position:fixed;right:16px;bottom:16px;z-index:9999;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;background:#333;color:#fff;font-size:20px;box-shadow:0 2px 8px rgba(0,0,0,.3);opacity:.85}
-  #bgm-btn:hover{opacity:1}
+  #bgm-btn,#bgm-more{position:fixed;right:16px;z-index:9999;border-radius:50%;border:0;cursor:pointer;background:#333;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);opacity:.85}
+  #bgm-btn{bottom:16px;width:46px;height:46px;font-size:20px}
+  #bgm-more{bottom:68px;width:30px;height:30px;font-size:14px;line-height:1;padding:0}
+  #bgm-btn:hover,#bgm-more:hover{opacity:1}
   #bgm-btn.on{animation:bgm-spin 4s linear infinite}
   #bgm-tip{position:fixed;right:70px;bottom:26px;z-index:9999;background:#333;color:#fff;font-size:12px;padding:4px 8px;border-radius:4px;display:none}
+  #bgm-panel{position:fixed;right:16px;bottom:106px;z-index:9999;width:220px;max-width:calc(100vw - 32px);background:#333;color:#fff;border-radius:8px;padding:10px;box-shadow:0 2px 8px rgba(0,0,0,.3);font-size:12px;display:none}
+  #bgm-panel.open{display:block}
+  #bgm-title{margin:0 0 8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  #bgm-ctl{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  #bgm-ctl button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer;padding:4px 8px;opacity:.9}
+  #bgm-ctl button:hover{opacity:1}
+  #bgm-ctl #bgm-shuffle{opacity:.45}
+  #bgm-ctl #bgm-shuffle.on{opacity:1}
+  #bgm-vol{width:100%;margin:0}
   @keyframes bgm-spin{to{transform:rotate(360deg)}}
   #bgm-yt{position:fixed;left:-9999px;width:1px;height:1px}
 </style>
 <div id="bgm-yt"></div>
 <span id="bgm-tip">點一下繼續播放</span>
+<div id="bgm-panel">
+  <p id="bgm-title">背景音樂</p>
+  <div id="bgm-ctl">
+    <button id="bgm-prev" type="button" title="上一首" aria-label="上一首">⏮</button>
+    <button id="bgm-play" type="button" title="播放／暫停" aria-label="播放或暫停">⏯</button>
+    <button id="bgm-next" type="button" title="下一首" aria-label="下一首">⏭</button>
+    <button id="bgm-shuffle" type="button" title="隨機播放" aria-label="隨機播放">🔀</button>
+  </div>
+  <input id="bgm-vol" type="range" min="0" max="100" step="1" aria-label="音量">
+</div>
+<button id="bgm-more" type="button" title="音樂控制" aria-label="音樂控制">⋯</button>
 <button id="bgm-btn" type="button" title="背景音樂" aria-label="背景音樂">🎵</button>
 <script>
 (function () {
   var KEY = 'bgm-state';
   var cfg = { playlist: '{{ m.playlist }}', video: '{{ m.video }}' };
-  var btn = document.getElementById('bgm-btn');
-  var tip = document.getElementById('bgm-tip');
+  var $ = function (id) { return document.getElementById(id); };
+  var btn = $('bgm-btn'), tip = $('bgm-tip'), panel = $('bgm-panel'), vol = $('bgm-vol'), shuf = $('bgm-shuffle');
   var st = {};
   try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
-  var player = null, ready = false;
+  var player = null, ready = false, started = false, wantPlay = false;
 
+  function persist() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
   function save() {
     if (!ready) return;
     try {
       st.time = player.getCurrentTime() || 0;
-      st.index = cfg.playlist ? player.getPlaylistIndex() : 0;
-      localStorage.setItem(KEY, JSON.stringify(st));
+      st.index = player.getPlaylistIndex();
+      if (st.index < 0) st.index = 0;
     } catch (e) {}
+    persist();
   }
   function ui(on) { btn.classList.toggle('on', on); btn.textContent = on ? '🎵' : '🔇'; }
+  function title() {
+    try { var t = player.getVideoData().title; if (t) $('bgm-title').textContent = t; } catch (e) {}
+  }
   ui(false);
+  vol.value = st.volume == null ? 40 : st.volume;
+  shuf.classList.toggle('on', !!st.shuffle);
 
   function load() {
+    if (player || $('bgm-api')) return;
     if (window.YT && YT.Player) return init();
     var s = document.createElement('script');
+    s.id = 'bgm-api';
     s.src = 'https://www.youtube.com/iframe_api';
     window.onYouTubeIframeAPIReady = init;
     document.head.appendChild(s);
   }
 
   function init() {
-    var vars = { controls: 0, playsinline: 1, rel: 0 };
-    var opts = { height: '1', width: '1', playerVars: vars, events: { onReady: onReady, onStateChange: onState } };
-    if (cfg.playlist) { vars.listType = 'playlist'; vars.list = cfg.playlist; }
-    else { opts.videoId = cfg.video; vars.loop = 1; vars.playlist = cfg.video; }
-    player = new YT.Player('bgm-yt', opts);
+    player = new YT.Player('bgm-yt', {
+      height: '1', width: '1',
+      playerVars: { controls: 0, playsinline: 1, rel: 0 },
+      events: { onReady: onReady, onStateChange: onState, onError: onError }
+    });
+  }
+
+  // 影片不能嵌入／已刪除等 → 自動跳下一首；連續失敗太多次就放棄，避免無限迴圈
+  var errs = 0;
+  function onError() {
+    errs++;
+    if (errs > 5) { ui(false); return; }
+    try { player.nextVideo(); } catch (e) {}
+  }
+
+  // 從清單（YouTube 播放清單，或 settings 的影片 ID 逗號清單）指定位置開始播
+  function start(index, time) {
+    var o = { index: index || 0, startSeconds: time || 0 };
+    if (cfg.playlist) { o.listType = 'playlist'; o.list = cfg.playlist; }
+    else o.playlist = cfg.video.split(',').map(function (v) { return v.trim(); }).filter(Boolean);
+    player.loadPlaylist(o);
+    started = true;
   }
 
   function onReady() {
     ready = true;
-    player.setVolume(st.volume || 40);
-    if (cfg.playlist) player.setLoop(true);
-    if (st.on) {
-      if (cfg.playlist) player.loadPlaylist({ listType: 'playlist', list: cfg.playlist, index: st.index || 0, startSeconds: st.time || 0 });
-      else player.loadVideoById({ videoId: cfg.video, startSeconds: st.time || 0 });
+    player.setVolume(Number(vol.value));
+    if (st.on || wantPlay) {
+      start(st.index, st.time);
       // 換頁後瀏覽器可能擋自動播放，1.5 秒沒播起來就提示使用者點一下
       setTimeout(function () {
-        if (player.getPlayerState() !== 1) { ui(false); tip.style.display = 'block'; }
+        if (player.getPlayerState() !== 1) { ui(false); tip.textContent = '點一下繼續播放'; tip.style.display = 'block'; }
       }, 1500);
     }
   }
 
   function onState(e) {
-    if (e.data === 1) { ui(true); tip.style.display = 'none'; }
+    if (e.data === 1) {
+      errs = 0; ui(true); tip.style.display = 'none'; title();
+      player.setLoop(true);
+      player.setShuffle(!!st.shuffle);
+    }
     if (e.data === 2) ui(false);
   }
 
-  btn.addEventListener('click', function () {
+  // 開啟／恢復播放（需在使用者操作中呼叫）
+  function play() {
+    st.on = true; persist();
     tip.style.display = 'none';
-    if (!ready) { st.on = true; load(); return; }
-    var playing = player.getPlayerState() === 1;
-    if (playing) { player.pauseVideo(); st.on = false; }
-    else {
-      st.on = true;
-      if (player.getPlayerState() === -1 || player.getPlayerState() === 5) {
-        if (cfg.playlist) player.loadPlaylist({ listType: 'playlist', list: cfg.playlist, index: st.index || 0, startSeconds: st.time || 0 });
-        else player.loadVideoById({ videoId: cfg.video, startSeconds: st.time || 0 });
-      } else player.playVideo();
-    }
-    save(); localStorage.setItem(KEY, JSON.stringify(st));
+    if (!ready) { wantPlay = true; load(); return; }
+    if (!started) start(st.index, st.time); else player.playVideo();
+  }
+  function pause() { st.on = false; persist(); if (ready) player.pauseVideo(); }
+  function toggle() {
+    if (ready && player.getPlayerState() === 1) pause(); else play();
+  }
+
+  btn.addEventListener('click', toggle);
+  $('bgm-play').addEventListener('click', toggle);
+  $('bgm-more').addEventListener('click', function () { panel.classList.toggle('open'); });
+  $('bgm-next').addEventListener('click', function () { if (!ready || !started) return play(); st.on = true; persist(); player.nextVideo(); });
+  $('bgm-prev').addEventListener('click', function () { if (!ready || !started) return play(); st.on = true; persist(); player.previousVideo(); });
+  shuf.addEventListener('click', function () {
+    st.shuffle = !st.shuffle; persist();
+    shuf.classList.toggle('on', st.shuffle);
+    if (ready && started) player.setShuffle(st.shuffle);
+  });
+  vol.addEventListener('input', function () {
+    st.volume = Number(vol.value); persist();
+    if (ready) player.setVolume(st.volume);
   });
 
   setInterval(function () { if (ready && st.on) save(); }, 1000);
   window.addEventListener('pagehide', save);
 
-  // 之前開著音樂 → 換頁後預先載入播放器接續
-  if (st.on) load();
+  if (st.on) {
+    // 之前開著音樂 → 換頁／重新整理後預先載入播放器接續
+    load();
+  } else if (st.on === undefined) {
+    // 第一次來：瀏覽器不允許自動出聲，第一次點擊或按鍵時才開始播
+    load();
+    tip.textContent = '點任何地方開始播放音樂';
+    tip.style.display = 'block';
+    var first = function (ev) {
+      document.removeEventListener('pointerdown', first, true);
+      document.removeEventListener('keydown', first, true);
+      if (st.on !== undefined) return;
+      // 點在播放器自己的按鈕上，由按鈕處理
+      if (ev.target && ev.target.closest && ev.target.closest('#bgm-btn,#bgm-more,#bgm-panel')) { tip.style.display = 'none'; return; }
+      play();
+    };
+    document.addEventListener('pointerdown', first, true);
+    document.addEventListener('keydown', first, true);
+  }
 })();
 </script>
 {% endif %}
