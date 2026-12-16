@@ -1,0 +1,18 @@
+---
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }}。作者：{{ site.author }}。內容以繁體中文撰寫。
+
+## 文章
+{% for post in site.posts %}
+{%- assign d = post.description | default: post.summary | default: post.excerpt | strip_html | strip_newlines | replace: '*', '' | truncate: 120 | strip %}
+- [{{ post.title | strip }}]({{ post.url | absolute_url }}){% if d != '' %}: {{ d }}{% endif %}
+{%- endfor %}
+
+## 分類
+- [旅遊]({{ "/travel" | absolute_url }})
+- [程式]({{ "/code" | absolute_url }})
+- [關於]({{ "/about" | absolute_url }})

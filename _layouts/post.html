@@ -14,10 +14,22 @@ layout: default
       <img src="{% if page.image contains 'http' %}{% include cloudinary.html text=page.image w=1200 %}{% else %}{{ site.github.url }}/assets/img/{{ page.image }}{% endif %}">
     </div>
   {% endif %}
+  {% if page.summary %}
+    <aside class="post-summary"><strong>重點摘要</strong>{{ page.summary | markdownify }}</aside>
+  {% endif %}
   <article>
     {%- comment -%} Cloudinary images: auto format/quality, max 1200px wide (see _includes/cloudinary.html) {%- endcomment -%}
     {% include cloudinary.html text=content w=1200 %}
   </article>
+  {% if page.faq %}
+    <section class="post-faq">
+      <h2>常見問題</h2>
+      {% for item in page.faq %}
+        <h3>{{ item.q }}</h3>
+        <div>{{ item.a | markdownify }}</div>
+      {% endfor %}
+    </section>
+  {% endif %}
   {% if site.hide_post_share != true %}
     {% include post-share.html %}
   {% endif %}

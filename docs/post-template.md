@@ -27,6 +27,13 @@ image: https://res.cloudinary.com/cpielda6/image/upload/v1234567890/封面.jpg
      ![說明](https://res.cloudinary.com/cpielda6/image/upload/e_pixelate_region:40,x_1850,y_2100,w_500,h_900/v1796265048/IMG_9942.jpg)
      壓縮參數會由網站接在馬賽克之後（先打馬賽克再縮小），座標不會跑掉。
   5. 存檔後先跑檢查：powershell -File scripts\check-posts.ps1
+  6. AEO（讓搜尋/回答引擎好引用，全部選填）：
+     - description: 一句話描述，會當 meta description（不寫就取內文第一行）
+     - summary: 文章開頭會顯示「重點摘要」方塊，寫 2～3 句：去哪、做什麼、重點
+     - faq: 文末會顯示「常見問題」，並自動產生 FAQPage 結構化資料；答案必須是文章內有寫的事實
+         faq:
+           - q: 第一個問題？
+             a: 答案。
 -->
 
 ## 第一天
