@@ -12,7 +12,9 @@ published: false
 ![3D地板彩繪](https://res.cloudinary.com/cpielda6/image/upload/v1797434928/IMG_0270.jpg)
 ↑ 萬聖節3D彩繪
 
-今天也是好天氣，今天的行程是沖繩 AEON 來客夢，這是這次沖繩行的第一間百貨公司。沖繩的百貨公司基本上都不收停車費，這一點真的很佛心，停車位也相當多，不用擔心找不到位置停車。
+**AEON 來客夢** [地圖連結](https://maps.app.goo.gl/tqteXWTQpBc8cdBv9)
+
+今天也是好天氣，今天的行程是「永旺夢樂城沖繩來客夢」，從那霸開過去大約 20 分鐘，我們大約早上十點到，人潮和車潮都蠻少的，逛起來很舒服。這是這次沖繩行的第一間百貨公司，沖繩的百貨公司基本上都不收停車費，這一點真的很佛心，停車位也相當多，不用擔心找不到位置停車。
 
 ![逛街逛街](https://res.cloudinary.com/cpielda6/image/upload/v1797434951/IMG_6104.jpg)
 ↑ 逛街逛街
@@ -33,6 +35,8 @@ published: false
 ![A&W名產薑汁汽水](https://res.cloudinary.com/cpielda6/image/upload/v1797434919/IMG_0284.jpg)
 ↑ A&W 薑汁汽水
 
+AEON 的退稅櫃台在大門出去的右手邊，只有兩位人員，手續不複雜，但服務人員會請你把所有購買的商品拿出來檢查，確認後再退回額外的稅金。我去的時候前面只有五組客人，離開前後面已經排了快十幾組，本來想提醒要退稅的人要提早去，不過 2026 年 11 月開始就有新的退稅方式了，這個退稅流程大概會變成我們這些老人的回憶了 :D
+
 **Tropical Beach 宜野灣海灘**
 
 從 AEON 到宜野灣海灘大概要 30 分鐘的車程，不過這段路車子很多，整體花了快 45 分鐘才到，抵達時大約是下午三點多快四點。
@@ -45,13 +49,13 @@ published: false
 
 從宜野灣開回那霸時，剛好遇上下班車潮，Google 地圖顯示只需要 45 分鐘，但這段路我們足足開了快一個半小時。慶幸的是零食準備充足，剛蓋完沙堡的我們三人邊開車邊偷偷捏一些小零食補充體力。
 
-![漂亮的海灘](https://res.cloudinary.com/cpielda6/image/upload/v1797434950/IMG_0299.jpg)
+![宜野灣漂亮的海灘](https://res.cloudinary.com/cpielda6/image/upload/v1797434950/IMG_0299.jpg)
 ↑ 宜野灣漂亮的海灘
 
-![漂亮的海灘](https://res.cloudinary.com/cpielda6/image/upload/v1797434916/IMG_0313.jpg)
+![遠方彷彿在下雨呢](https://res.cloudinary.com/cpielda6/image/upload/v1797434916/IMG_0313.jpg)
 ↑ 遠方彷彿在下雨呢
 
-![漂亮的海灘](https://res.cloudinary.com/cpielda6/image/upload/v1797434950/IMG_0303.jpg)
+![藍天大海沙灘，就差俊男和美女了 (X)](https://res.cloudinary.com/cpielda6/image/upload/v1797434950/IMG_0303.jpg)
 ↑ 藍天大海沙灘，就差俊男和美女了 (X)
 
 **Check-in 松尾2飯店 那霸。國際通**
@@ -71,9 +75,6 @@ published: false
 
 腰內肉套餐外皮酥脆，肉質肥美，鮮嫩又多汁，另一份套餐的里肌肉也不分上下，肉質比較結實，屬於有點力氣卻包含著溫柔的口感，如果要用人來比喻，大概就像我一樣，是稍微有在運動、但還是很溫柔的大叔口感（邁歐北共）。
 如果是多人去，我會推薦腰內和里肌各點一份，互相分享著吃，除了可以吃到不同的口感，還能在油花和溫柔之間互相取暖。
-
-![[Pasted image 20261222065801.png]]
-↑ 炸串的菜單借用Google的照片 [拍攝者](https://www.google.com/maps/contrib/108731734008866775000/photos/@25.0068921,121.5270146,13z/data=!3m1!4b1!4m3!8m2!3m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D#:~:text=%E5%8F%96%E5%BE%97%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F-,agargo,-%E5%9C%A8%E5%9C%B0%E5%9A%AE%E5%B0%8E)
 
 ![應該是腰內豬排](https://res.cloudinary.com/cpielda6/image/upload/v1797434948/IMG_0323.jpg)
 ↑ 應該是腰內豬排
