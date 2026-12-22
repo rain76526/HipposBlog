@@ -23,7 +23,7 @@ published: false
 
 剛進大門的迎賓地板上，就有很大的3D立體畫。媽媽和小孩在一樓的 H&M、GU、Uniqlo 迷路了好一段時間，我則是在 3Coins 和 Big Camera 逛翻了。
 
-來客夢的樓層配置可以看[官方樓層圖](https://okinawarycom.aeonmall.jp/floormap)。
+來客夢的樓層配置可以看[官方樓層圖（PDF）](https://file-cdn.aeonmall.jp/uploads/ac71771a-f2c4-44d2-be1b-e62eb7f7e1c3.pdf)。
 
 不知不覺逛到了中午用餐時間，午餐選了我們來第二次了都還沒吃過的 A&W Burger。這次點的是招牌 The A&W Burger，搭配薑汁汽水和捲捲薯條，我自己給予相當高的評價，起司的香濃和番茄的酸味，結合漢堡肉的油脂香味，真的好好吃。雖然不能說是我吃過最好吃的漢堡，但真不愧是沖繩的名產之一，如果愛吃漢堡，真的可以試一次。
 
