@@ -5,7 +5,7 @@ author: 大麥河馬
 categories: travel
 tags: [日本,沖繩,旅遊]
 image: https://res.cloudinary.com/cpielda6/image/upload/v1797261418/IMG_0093.jpg
-published: false
+published: true
 ---
 **第5天｜終於放晴！沖繩兒童王國，一整天玩到停不下來**
 
