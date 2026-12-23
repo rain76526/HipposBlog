@@ -5,6 +5,7 @@ author: 大麥河馬
 categories: travel
 tags: [日本,沖繩,旅遊]
 image: https://res.cloudinary.com/cpielda6/image/upload/v1797434941/IMG_0258.jpg
+image_position: center 75%
 ---
 **第6天｜AEON 來客夢，Tropical Beach 回國際通住宿**
 
